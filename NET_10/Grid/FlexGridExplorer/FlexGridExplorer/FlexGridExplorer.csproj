@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
@@ -102,31 +102,43 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="C1.WinUI.Accordion">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Core">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
+    </PackageReference>
+    <PackageReference Include="C1.WinUI.DataFilter">
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.DataPager">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
+    </PackageReference>
+    <PackageReference Include="C1.WinUI.DateTimeEditors">
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Grid">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Grid.ConditionalFormatting">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Grid.Excel">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
+    </PackageReference>
+    <PackageReference Include="C1.WinUI.GridControl">
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Input">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
+    </PackageReference>
+    <PackageReference Include="C1.WinUI.Menu">
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.RulesManager">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.7.251014001" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.0.1" />
     <Manifest Include="$(ApplicationManifest)" />
   </ItemGroup>
   <ItemGroup>

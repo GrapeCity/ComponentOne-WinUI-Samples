@@ -61,23 +61,23 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="C1.WinUI.Core">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.DataPager">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Input">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.ListView">
-      <Version>1.7.20261.127-beta</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Menu">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.2.251219" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.7463" />
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.251106002" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Compile Update="Resources\AppResources.Designer.cs">

@@ -249,4 +249,7 @@
     <value>ゲージポインターの表示方法を示します</value>
     <comment>Shows how to display a gauge pointer</comment>
   </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
 </root>

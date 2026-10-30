@@ -384,23 +384,23 @@
     <EmbeddedResource Include="Resources\programming-language-tree.mermaid" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="C1.Chart.Drawing" Version="10.0.20261.*" />
+    <PackageReference Include="C1.Chart.Drawing" Version="10.0.20262.*" />
     <PackageReference Include="C1.WinUI.Chart">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Core">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Diagram">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Input">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
     <PackageReference Include="C1.WinUI.Rendering">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.7.251014001" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.0.1" />
     <Manifest Include="$(ApplicationManifest)" />
   </ItemGroup>
   <!-- 

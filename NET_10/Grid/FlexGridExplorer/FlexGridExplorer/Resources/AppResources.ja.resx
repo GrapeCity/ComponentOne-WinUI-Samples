@@ -736,4 +736,16 @@
     <value>別のグループを追加</value>
     <comment>Add another group</comment>
   </data>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>タイトル</value>
+    <comment>Title</comment>
+  </data>
+  <data name="ChannelLabel" xml:space="preserve">
+    <value>チャンネル</value>
+    <comment>Channel</comment>
+  </data>
+  <data name="LoadingMessage" xml:space="preserve">
+    <value>読み込み中...</value>
+    <comment>Loading...</comment>
+  </data>
 </root>

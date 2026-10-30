@@ -19,7 +19,7 @@ namespace FlexChartExplorer.Resources {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class AppResources {
@@ -1109,6 +1109,15 @@ namespace FlexChartExplorer.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The sample shows how to create quadrants using RangeZone&apos;s..
+        /// </summary>
+        public static string QuadrantsDescription {
+            get {
+                return ResourceManager.GetString("QuadrantsDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Quartile Calculation:.
         /// </summary>
         public static string QuartileCalculation {
@@ -1159,6 +1168,33 @@ namespace FlexChartExplorer.Resources {
         public static string RangeSelectorTitle {
             get {
                 return ResourceManager.GetString("RangeSelectorTitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The sample shows how to use RangeZone to highlight rectangular regions of plot..
+        /// </summary>
+        public static string RangeZonesDescription {
+            get {
+                return ResourceManager.GetString("RangeZonesDescription", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Range Zones.
+        /// </summary>
+        public static string RangeZonesHeader {
+            get {
+                return ResourceManager.GetString("RangeZonesHeader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Range Zones.
+        /// </summary>
+        public static string RangeZonesTitle {
+            get {
+                return ResourceManager.GetString("RangeZonesTitle", resourceCulture);
             }
         }
         

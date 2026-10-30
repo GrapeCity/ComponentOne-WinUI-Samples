@@ -217,4 +217,7 @@
   <data name="PointerDescription" xml:space="preserve">
     <value>Shows how to display a gauge pointer</value>
   </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
 </root>

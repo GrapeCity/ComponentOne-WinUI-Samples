@@ -48,7 +48,9 @@ namespace FlexChartExplorer
                     new SampleItem<HistogramChart>(),
                     new SampleItem<Radar>(),    
                     new SampleItem<SunburstChart>(),
-                    new SampleItem<WaterfallChart>()
+                    new SampleItem<WaterfallChart>(),
+                    new SampleItem<RangeZones>(),
+                    new SampleItem<Quadrants>(),
                 }
             });
 

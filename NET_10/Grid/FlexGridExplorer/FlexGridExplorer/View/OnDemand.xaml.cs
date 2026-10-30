@@ -7,7 +7,7 @@ namespace FlexGridExplorer
 {
     public sealed partial class OnDemand : UserControl
     {
-        YouTubeCollectionView _dataCollection;
+        YouTubeDataCollection _dataCollection;
 
         public OnDemand()
         {
@@ -15,7 +15,7 @@ namespace FlexGridExplorer
             Tag = AppResources.OnDemandDescription;
             emptyListLabel.Text = AppResources.EmptyListText;
 
-            _dataCollection = new YouTubeCollectionView() { PageSize = 50 };
+            _dataCollection = new YouTubeDataCollection() { PageSize = 50 };
             grid.ItemsSource = _dataCollection;
             search.Text = "WinUI";
             var task = PerformSearch();

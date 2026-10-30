@@ -25,7 +25,7 @@
             <TextBlock x:Name="lblSweepAngle" Text="Sweep Angle " VerticalAlignment="Center"  Margin="5"/>
             <input:C1NumericBox x:Name="SweepAngleStepper" Value="{Binding SweepAngle, Mode=TwoWay}" Minimum="45" Maximum="360" Increment="45" HorizontalAlignment="Stretch" VerticalAlignment="Center" ValueChanged="NumericBox_ValueChanged"/>
             <StackPanel Orientation="Horizontal" Grid.Column="2"  Margin="5">
-                <core:C1CheckBox x:Name="chkReversed" IsChecked="{Binding IsReversed, ElementName=Gauge, Mode=TwoWay}" VerticalAlignment="Center"/>
+                <core:C1CheckBox MinWidth="0" x:Name="chkReversed" IsChecked="{Binding IsReversed, ElementName=Gauge, Mode=TwoWay}" VerticalAlignment="Center"/>
                 <TextBlock x:Name="lblReversed" Text="Reversed " VerticalAlignment="Center" Margin="5"/>
             </StackPanel>
         </core:C1WrapPanel>

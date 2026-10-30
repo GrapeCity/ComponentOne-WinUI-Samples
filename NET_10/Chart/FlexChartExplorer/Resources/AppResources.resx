@@ -632,4 +632,16 @@ To create multiple pie charts, just specify several comma-separated properties i
   <data name="ShowR2" xml:space="preserve">
     <value>Show R2</value>
   </data>
+  <data name="RangeZonesDescription" xml:space="preserve">
+    <value>The sample shows how to use RangeZone to highlight rectangular regions of plot.</value>
+  </data>
+  <data name="RangeZonesTitle" xml:space="preserve">
+    <value>Range Zones</value>
+  </data>
+  <data name="RangeZonesHeader" xml:space="preserve">
+    <value>Range Zones</value>
+  </data>
+  <data name="QuadrantsDescription" xml:space="preserve">
+    <value>The sample shows how to create quadrants using RangeZone's.</value>
+  </data>
 </root>

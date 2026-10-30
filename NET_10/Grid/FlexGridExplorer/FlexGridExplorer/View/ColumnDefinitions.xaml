@@ -4,11 +4,12 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:i="using:Microsoft.Xaml.Interactivity"
     xmlns:c1="using:C1.WinUI.Grid"
     mc:Ignorable="d">
 
     <Grid>
-        <c1:FlexGrid x:Name="grid" AutoGenerateColumns="False">
+        <c1:FlexGrid x:Name="grid" AutoGenerateColumns="False" FilterMode="Value" ShowConditionalFilterMenu="true">
             <c1:FlexGrid.Columns>
                 <c1:GridColumn Binding="Active" MinWidth="70" Width="0.5*"/>
                 <c1:GridColumn Binding="Id" IsReadOnly="true" MinWidth="100" Width="*"/>

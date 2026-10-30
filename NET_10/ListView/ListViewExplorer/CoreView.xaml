@@ -63,7 +63,7 @@
                 <TextBlock Text="{Binding Description}" Style="{StaticResource descriptionStyle}" />
             </Border>
             <Border Grid.Row="2">
-                <ContentControl Content="{Binding Sample}" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+                <ContentControl Content="{Binding Sample}" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" IsTabStop="False" />
             </Border>
         </Grid>
     </Grid>

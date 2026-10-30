@@ -41,9 +41,9 @@
     <ProjectCapability Include="Msix" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="C1.FlexReport" Version="10.0.20261.161" />
+    <PackageReference Include="C1.FlexReport" Version="10.0.20262.176" />
     <PackageReference Include="C1.WinUI.Viewer">
-      <Version>1.7.20261.127</Version>
+      <Version>2.0.20262.63</Version>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>

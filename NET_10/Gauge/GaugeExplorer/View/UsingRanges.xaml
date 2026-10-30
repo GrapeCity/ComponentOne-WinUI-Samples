@@ -18,7 +18,7 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
         <StackPanel Orientation="Horizontal" Grid.Row="0">
-            <core:C1CheckBox IsChecked="{Binding ShowRanges,Mode=TwoWay}" VerticalAlignment="Stretch"/>
+            <core:C1CheckBox MinWidth="0" IsChecked="{Binding ShowRanges,Mode=TwoWay}" VerticalAlignment="Stretch"/>
             <TextBlock x:Name="lblShowRanges" Text="Show ranges" HorizontalAlignment="Stretch" VerticalAlignment="Center"/>
             <TextBlock x:Name="lblValue" Text="Value" VerticalAlignment="Center" Margin="10,0,0,0"/>
             <input:C1NumericBox Value="{Binding Value,Mode=TwoWay}" Increment="25" HorizontalAlignment="Center"/>

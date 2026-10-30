@@ -12,3 +12,5 @@ Shows the following samples
 * AutomaticScaling
 * Direction
 * BulletGraph
+* MarksandLabels
+* Pointer

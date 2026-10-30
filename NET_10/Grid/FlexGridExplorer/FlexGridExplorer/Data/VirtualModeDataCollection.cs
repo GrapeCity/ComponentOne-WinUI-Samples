@@ -13,7 +13,7 @@ namespace FlexGridExplorer
 
         protected override async Task<Tuple<int, IReadOnlyList<Customer>>> GetPageAsync(int pageIndex, int startingIndex, int count, IReadOnlyList<SortDescription> sortDescriptions = null, FilterExpression filterExpression = null, CancellationToken cancellationToken = default(CancellationToken))
         {
-            await Task.Delay(500, cancellationToken);//Simulates network traffic.
+            await Task.Delay(3000, cancellationToken);//Simulates network traffic.
             return new Tuple<int, IReadOnlyList<Customer>>(TotalCount, Enumerable.Range(startingIndex, count).Select(i => new Customer(i)).ToList());
         }
     }

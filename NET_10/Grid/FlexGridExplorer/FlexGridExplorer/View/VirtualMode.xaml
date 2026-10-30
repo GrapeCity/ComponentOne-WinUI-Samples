@@ -5,9 +5,31 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:c1="using:C1.WinUI.Grid"
+    xmlns:i="using:Microsoft.Xaml.Interactivity"
+    xmlns:local="using:FlexGridExplorer"
     mc:Ignorable="d">
-
+    <UserControl.Resources>
+        <Storyboard x:Key="messageAnimation">
+            <DoubleAnimation From="0" To="1" RepeatBehavior="Forever" AutoReverse="True" Storyboard.TargetName="message" Storyboard.TargetProperty="Opacity">
+                <DoubleAnimation.EasingFunction>
+                    <CircleEase EasingMode="EaseInOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+        </Storyboard>
+    </UserControl.Resources>
     <Grid>
-        <c1:FlexGrid x:Name="grid"/>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="message" TextAlignment="Center" Margin="4" IsHitTestVisible="False"/>
+        <c1:FlexGrid x:Name="grid" HeadersVisibility="All" Grid.Row="1">
+            <c1:FlexGrid.CellFactory>
+                <local:RowHeaderNumbersCellFactory UseDataIndex="True" />
+            </c1:FlexGrid.CellFactory>
+            <i:Interaction.Behaviors>
+                <c1:SkeletonLoadingBehavior />
+            </i:Interaction.Behaviors>
+        </c1:FlexGrid>
     </Grid>
 </UserControl>

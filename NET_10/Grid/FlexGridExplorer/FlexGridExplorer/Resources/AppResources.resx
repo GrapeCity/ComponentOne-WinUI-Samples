@@ -619,4 +619,13 @@
     <value>Add another group</value>
     <comment>Add another group</comment>
   </data>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="ChannelLabel" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="LoadingMessage" xml:space="preserve">
+    <value>Loading...</value>
+  </data>
 </root>
